@@ -1,0 +1,5 @@
+2026/09/22-09:18:23.211 3db0 Reusing MANIFEST C:\Users\egork\source\repos\SimpleBrowser\SimpleBrowser\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\SimpleBrowser.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/09/22-09:18:23.215 3db0 Recovering log #3
+2026/09/22-09:18:23.215 3db0 Level-0 table #3: started
+2026/09/22-09:18:23.236 3db0 Level-0 table #3: 35972 bytes OK
+2026/09/22-09:18:23.257 3db0 Delete type=0 #3
